@@ -1,0 +1,361 @@
+ticket_id,created_date,channel,city,category,agent_id,first_response_min,resolution_hrs,reopened,csat
+T1001,2025-01-01,Chat,Bhopal,Delivery Delay,A08,2,2.1,0,4
+T1002,2025-01-01,Chat,Jabalpur,Wrong Item,A02,2,31.4,1,2
+T1003,2025-01-02,Call,Bhopal,Delivery Delay,A05,2,1.0,0,4
+T1004,2025-01-02,Chat,Jabalpur,Refund,A06,2,1.9,0,4
+T1005,2025-01-03,Chat,Indore,Wrong Item,A03,3,41.8,0,4
+T1006,2025-01-03,Chat,Indore,Delivery Delay,A08,3,1.2,1,5
+T1007,2025-01-03,Chat,Jabalpur,Payment Issue,A02,3,12.8,0,3
+T1008,2025-01-04,Chat,Gwalior,Payment Issue,A03,1,18.4,1,4
+T1009,2025-01-04,Email,Indore,App Issue,A03,25,37.6,0,3
+T1010,2025-01-04,Chat,Bhopal,Payment Issue,A02,2,10.0,0,5
+T1011,2025-01-04,Call,Gwalior,Payment Issue,A08,2,7.5,0,3
+T1012,2025-01-04,Call,Indore,Payment Issue,A04,2,23.6,0,4
+T1013,2025-01-05,Email,Bhopal,Wrong Item,A08,82,34.4,0,2
+T1014,2025-01-06,Chat,Bhopal,Wrong Item,A01,1,3.3,0,4
+T1015,2025-01-06,Chat,Bhopal,Delivery Delay,A08,4,1.8,0,4
+T1016,2025-01-06,Call,Bhopal,Payment Issue,A06,2,6.6,0,5
+T1017,2025-01-07,Email,Indore,Delivery Delay,A04,71,1.2,0,4
+T1018,2025-01-07,Call,Indore,Refund,A08,2,17.9,0,4
+T1019,2025-01-08,Chat,Indore,Refund,A04,1,28.4,0,3
+T1020,2025-01-08,Call,Gwalior,Refund,A05,1,34.5,1,4
+T1021,2025-01-08,Call,Indore,Delivery Delay,A04,1,2.2,0,4
+T1022,2025-01-08,Chat,Bhopal,Payment Issue,A05,5,7.9,0,5
+T1023,2025-01-08,Chat,Bhopal,Payment Issue,A05,2,12.7,0,4
+T1024,2025-01-08,Chat,Bhopal,Wrong Item,A04,2,2.2,0,4
+T1025,2025-01-09,Email,Indore,App Issue,A04,84,5.3,0,4
+T1026,2025-01-09,Chat,Bhopal,Delivery Delay,A05,4,1.7,0,5
+T1027,2025-01-09,Chat,Indore,Delivery Delay,A02,1,2.0,0,4
+T1028,2025-01-09,Call,Bhopal,Delivery Delay,A05,2,3.0,0,5
+T1029,2025-01-09,Email,Indore,Delivery Delay,A08,11,6.2,0,4
+T1030,2025-01-09,Call,Indore,Delivery Delay,A05,2,1.1,0,5
+T1031,2025-01-09,Email,Jabalpur,Delivery Delay,A02,5,4.3,0,4
+T1032,2025-01-09,Chat,Jabalpur,Delivery Delay,A03,1,2.2,0,4
+T1033,2025-01-09,Chat,Indore,Delivery Delay,A07,2,5.3,0,5
+T1034,2025-01-10,Email,Gwalior,Wrong Item,A06,18,10.2,0,4
+T1035,2025-01-10,Chat,Bhopal,Refund,A08,3,111.1,0,1
+T1036,2025-01-10,Email,Indore,Wrong Item,A02,56,34.4,0,3
+T1037,2025-01-10,Call,Bhopal,Payment Issue,A06,2,13.4,0,3
+T1038,2025-01-11,Chat,Indore,Wrong Item,A07,3,2.6,1,5
+T1039,2025-01-11,Chat,Jabalpur,Refund,A06,1,22.9,0,3
+T1040,2025-01-11,Email,Indore,Wrong Item,A03,32,62.2,1,2
+T1041,2025-01-12,Chat,Bhopal,Payment Issue,A04,5,18.6,0,4
+T1042,2025-01-12,Email,Gwalior,Delivery Delay,A01,73,1.4,0,4
+T1043,2025-01-12,Call,Gwalior,Delivery Delay,A08,1,6.5,0,4
+T1044,2025-01-12,Call,Indore,Delivery Delay,A02,2,0.8,0,5
+T1045,2025-01-13,Email,Bhopal,Payment Issue,A08,55,12.8,0,5
+T1046,2025-01-13,Chat,Jabalpur,Payment Issue,A06,2,16.8,0,4
+T1047,2025-01-13,Chat,Indore,Wrong Item,A02,5,27.0,0,2
+T1048,2025-01-13,Email,Bhopal,Refund,A07,56,74.7,1,3
+T1049,2025-01-13,Chat,Gwalior,Refund,A03,1,39.0,1,2
+T1050,2025-01-14,Call,Indore,Payment Issue,A04,1,4.7,0,5
+T1051,2025-01-14,Chat,Gwalior,Delivery Delay,A07,2,5.8,0,5
+T1052,2025-01-14,Chat,Bhopal,Delivery Delay,A03,3,3.7,0,4
+T1053,2025-01-14,Email,Bhopal,Wrong Item,A06,41,7.6,0,4
+T1054,2025-01-14,Chat,Jabalpur,Refund,A06,7,30.7,0,3
+T1055,2025-01-15,Chat,Bhopal,Delivery Delay,A05,4,1.7,0,3
+T1056,2025-01-15,Email,Jabalpur,Delivery Delay,A07,28,4.6,0,4
+T1057,2025-01-15,Chat,Indore,Payment Issue,A04,1,6.7,0,5
+T1058,2025-01-15,Chat,Jabalpur,Payment Issue,A06,3,9.6,0,3
+T1059,2025-01-15,Call,Indore,Wrong Item,A03,1,29.8,0,4
+T1060,2025-01-15,Call,Gwalior,Delivery Delay,A02,1,2.7,0,4
+T1061,2025-01-16,Call,Jabalpur,Delivery Delay,A05,3,10.6,0,4
+T1062,2025-01-16,Call,Gwalior,App Issue,A08,2,5.9,1,3
+T1063,2025-01-16,Call,Indore,Payment Issue,A04,1,23.0,0,4
+T1064,2025-01-16,Chat,Indore,Delivery Delay,A08,3,3.0,0,4
+T1065,2025-01-17,Call,Indore,Refund,A08,2,69.4,0,2
+T1066,2025-01-17,Chat,Bhopal,App Issue,A06,4,4.3,0,5
+T1067,2025-01-17,Chat,Bhopal,Wrong Item,A02,6,30.1,0,3
+T1068,2025-01-17,Chat,Gwalior,Payment Issue,A07,3,14.1,1,4
+T1069,2025-01-18,Chat,Bhopal,Refund,A08,3,38.9,1,3
+T1070,2025-01-18,Call,Bhopal,Payment Issue,A04,2,3.6,0,4
+T1071,2025-01-18,Call,Indore,Delivery Delay,A04,2,3.7,0,5
+T1072,2025-01-19,Call,Bhopal,Payment Issue,A01,1,14.2,0,4
+T1073,2025-01-19,Chat,Bhopal,Delivery Delay,A08,1,0.5,1,5
+T1074,2025-01-19,Call,Bhopal,Delivery Delay,A06,1,7.2,1,4
+T1075,2025-01-20,Chat,Indore,Refund,A07,5,49.6,0,3
+T1076,2025-01-21,Call,Indore,Wrong Item,A03,1,27.5,0,5
+T1077,2025-01-21,Chat,Indore,Delivery Delay,A06,2,3.2,0,5
+T1078,2025-01-21,Email,Gwalior,Payment Issue,A04,48,29.6,1,4
+T1079,2025-01-22,Call,Indore,Delivery Delay,A08,2,4.7,0,4
+T1080,2025-01-22,Email,Jabalpur,Refund,A08,29,7.1,0,5
+T1081,2025-01-22,Chat,Indore,Delivery Delay,A06,2,1.0,0,4
+T1082,2025-01-22,Chat,Bhopal,Payment Issue,A04,1,13.8,0,4
+T1083,2025-01-22,Email,Indore,Delivery Delay,A07,16,14.2,0,3
+T1084,2025-01-23,Call,Bhopal,Payment Issue,A02,1,10.7,0,4
+T1085,2025-01-24,Chat,Jabalpur,App Issue,A05,2,4.9,0,5
+T1086,2025-01-24,Call,Gwalior,Delivery Delay,A05,2,0.7,0,5
+T1087,2025-01-24,Chat,Bhopal,Wrong Item,A08,1,12.0,1,3
+T1088,2025-01-24,Chat,Bhopal,Refund,A01,1,17.1,0,5
+T1089,2025-01-25,Email,Gwalior,App Issue,A01,13,1.2,0,4
+T1090,2025-01-25,Chat,Indore,Payment Issue,A08,3,5.4,0,4
+T1091,2025-01-25,Chat,Indore,Delivery Delay,A02,1,5.1,0,5
+T1092,2025-01-25,Chat,Bhopal,Refund,A02,2,54.9,1,2
+T1093,2025-01-25,Chat,Jabalpur,Wrong Item,A07,5,1.9,0,4
+T1094,2025-01-25,Call,Indore,Refund,A03,1,42.6,0,3
+T1095,2025-01-26,Chat,Indore,Refund,A06,2,67.6,0,2
+T1096,2025-01-26,Email,Bhopal,Delivery Delay,A07,99,7.7,0,4
+T1097,2025-01-26,Chat,Bhopal,Wrong Item,A02,1,54.9,0,2
+T1098,2025-01-26,Email,Indore,Delivery Delay,A05,19,2.0,0,4
+T1099,2025-01-27,Chat,Bhopal,Payment Issue,A02,4,6.5,0,3
+T1100,2025-01-27,Email,Jabalpur,Wrong Item,A07,55,28.3,0,3
+T1101,2025-01-27,Chat,Indore,Delivery Delay,A08,1,7.0,0,5
+T1102,2025-01-27,Call,Bhopal,Refund,A08,1,102.8,0,1
+T1103,2025-01-27,Chat,Bhopal,Refund,A07,7,106.9,0,1
+T1104,2025-01-28,Chat,Indore,Delivery Delay,A05,4,5.0,0,5
+T1105,2025-01-28,Chat,Indore,App Issue,A07,3,8.0,0,4
+T1106,2025-01-28,Chat,Indore,Payment Issue,A04,1,6.5,0,5
+T1107,2025-01-28,Call,Bhopal,Delivery Delay,A03,1,3.7,0,4
+T1108,2025-01-28,Chat,Indore,Refund,A03,2,49.3,0,3
+T1109,2025-01-28,Email,Bhopal,Delivery Delay,A01,9,2.3,0,5
+T1110,2025-01-29,Chat,Bhopal,Delivery Delay,A03,3,7.0,0,4
+T1111,2025-01-29,Call,Indore,App Issue,A02,3,4.4,1,5
+T1112,2025-01-29,Chat,Bhopal,Wrong Item,A06,3,30.6,0,3
+T1113,2025-01-29,Call,Bhopal,Wrong Item,A04,1,24.5,0,3
+T1114,2025-01-29,Chat,Indore,Payment Issue,A07,3,46.7,0,3
+T1115,2025-01-30,Call,Indore,Payment Issue,A05,2,20.1,0,4
+T1116,2025-01-30,Call,Indore,Payment Issue,A05,2,8.0,0,5
+T1117,2025-01-30,Chat,Bhopal,Payment Issue,A06,1,14.6,0,4
+T1118,2025-01-30,Call,Gwalior,Delivery Delay,A08,2,0.6,0,5
+T1119,2025-01-31,Chat,Bhopal,Wrong Item,A06,2,2.2,1,4
+T1120,2025-01-31,Chat,Bhopal,App Issue,A04,2,0.1,0,5
+T1121,2025-01-31,Chat,Gwalior,Refund,A05,2,41.3,0,3
+T1122,2025-02-01,Chat,Indore,App Issue,A04,1,8.2,0,4
+T1123,2025-02-01,Chat,Indore,Delivery Delay,A06,2,9.4,0,3
+T1124,2025-02-01,Chat,Indore,Wrong Item,A01,2,32.7,0,5
+T1125,2025-02-02,Chat,Bhopal,App Issue,A06,5,0.9,0,5
+T1126,2025-02-02,Email,Bhopal,Delivery Delay,A03,35,1.8,0,5
+T1127,2025-02-02,Chat,Bhopal,Delivery Delay,A05,1,0.9,0,4
+T1128,2025-02-02,Chat,Bhopal,Refund,A06,2,26.3,0,4
+T1129,2025-02-02,Chat,Indore,Refund,A05,5,84.7,0,2
+T1130,2025-02-03,Chat,Jabalpur,App Issue,A08,2,15.1,0,4
+T1131,2025-02-03,Chat,Bhopal,Refund,A03,4,59.2,0,2
+T1132,2025-02-03,Chat,Indore,Payment Issue,A04,2,7.0,0,4
+T1133,2025-02-04,Chat,Bhopal,Wrong Item,A05,5,33.4,0,4
+T1134,2025-02-04,Chat,Jabalpur,Wrong Item,A03,1,3.5,0,5
+T1135,2025-02-06,Call,Bhopal,Delivery Delay,A07,1,1.9,0,5
+T1136,2025-02-06,Email,Gwalior,Wrong Item,A03,17,19.7,0,4
+T1137,2025-02-06,Chat,Indore,Refund,A04,2,63.5,0,2
+T1138,2025-02-06,Chat,Bhopal,Payment Issue,A04,2,7.1,0,4
+T1139,2025-02-06,Email,Indore,Wrong Item,A07,6,25.0,0,3
+T1140,2025-02-07,Chat,Bhopal,Payment Issue,A05,2,5.0,0,5
+T1141,2025-02-07,Chat,Jabalpur,Payment Issue,A08,4,3.1,0,4
+T1142,2025-02-07,Chat,Indore,Delivery Delay,A01,2,14.3,0,4
+T1143,2025-02-08,Chat,Gwalior,Payment Issue,A01,2,0.7,0,4
+T1144,2025-02-08,Chat,Indore,Payment Issue,A06,3,8.1,0,3
+T1145,2025-02-09,Email,Indore,Delivery Delay,A04,38,5.4,0,5
+T1146,2025-02-09,Chat,Jabalpur,Refund,A02,2,18.7,0,4
+T1147,2025-02-09,Chat,Jabalpur,Payment Issue,A02,1,37.0,0,3
+T1148,2025-02-09,Email,Indore,Delivery Delay,A08,78,2.3,0,4
+T1149,2025-02-09,Chat,Gwalior,Payment Issue,A02,1,8.6,0,4
+T1150,2025-02-09,Chat,Bhopal,App Issue,A02,2,11.1,0,5
+T1151,2025-02-09,Email,Bhopal,Delivery Delay,A08,80,2.9,0,4
+T1152,2025-02-09,Call,Bhopal,Wrong Item,A02,1,36.2,1,3
+T1153,2025-02-09,Email,Indore,Wrong Item,A07,59,39.5,0,3
+T1154,2025-02-09,Chat,Indore,Wrong Item,A02,1,8.6,0,4
+T1155,2025-02-10,Chat,Indore,Delivery Delay,A04,2,0.8,0,4
+T1156,2025-02-10,Chat,Bhopal,Wrong Item,A06,1,24.1,0,4
+T1157,2025-02-10,Chat,Jabalpur,Delivery Delay,A07,3,0.2,0,4
+T1158,2025-02-10,Chat,Jabalpur,Refund,A03,1,44.5,0,2
+T1159,2025-02-10,Chat,Gwalior,Wrong Item,A02,1,26.5,0,4
+T1160,2025-02-10,Chat,Bhopal,Refund,A04,1,18.1,0,4
+T1161,2025-02-10,Call,Jabalpur,App Issue,A03,1,6.2,0,5
+T1162,2025-02-11,Email,Bhopal,Refund,A05,34,22.1,0,3
+T1163,2025-02-11,Chat,Gwalior,Delivery Delay,A05,4,3.4,0,5
+T1164,2025-02-11,Chat,Bhopal,Refund,A03,1,43.8,0,3
+T1165,2025-02-11,Chat,Bhopal,Refund,A07,4,45.8,1,2
+T1166,2025-02-11,Chat,Bhopal,App Issue,A01,2,8.5,0,4
+T1167,2025-02-11,Chat,Gwalior,Wrong Item,A02,1,79.1,1,2
+T1168,2025-02-11,Call,Bhopal,Delivery Delay,A06,1,0.7,0,4
+T1169,2025-02-12,Call,Bhopal,Wrong Item,A04,1,45.8,0,4
+T1170,2025-02-12,Chat,Bhopal,Refund,A03,3,79.5,0,2
+T1171,2025-02-12,Call,Indore,Payment Issue,A02,2,18.7,0,5
+T1172,2025-02-12,Call,Jabalpur,Refund,A05,1,30.0,0,4
+T1173,2025-02-12,Chat,Indore,Refund,A04,2,25.9,0,4
+T1174,2025-02-12,Email,Indore,App Issue,A07,22,29.0,0,4
+T1175,2025-02-12,Chat,Indore,Refund,A02,3,14.2,1,4
+T1176,2025-02-13,Email,Jabalpur,Delivery Delay,A08,47,0.8,0,4
+T1177,2025-02-13,Call,Bhopal,Delivery Delay,A04,1,1.6,0,5
+T1178,2025-02-14,Chat,Gwalior,App Issue,A07,4,11.5,0,4
+T1179,2025-02-14,Chat,Gwalior,Delivery Delay,A02,2,3.5,0,5
+T1180,2025-02-14,Chat,Gwalior,Wrong Item,A01,3,9.3,1,4
+T1181,2025-02-14,Email,Jabalpur,Payment Issue,A01,25,4.3,0,4
+T1182,2025-02-14,Chat,Gwalior,Delivery Delay,A08,3,5.2,0,4
+T1183,2025-02-14,Chat,Gwalior,Payment Issue,A01,3,20.2,0,4
+T1184,2025-02-14,Call,Bhopal,Delivery Delay,A01,2,4.7,0,3
+T1185,2025-02-15,Chat,Bhopal,Payment Issue,A03,3,21.0,0,4
+T1186,2025-02-15,Email,Bhopal,Payment Issue,A01,70,20.3,0,3
+T1187,2025-02-15,Call,Indore,Delivery Delay,A05,1,1.0,0,5
+T1188,2025-02-15,Email,Bhopal,Wrong Item,A01,44,23.7,0,3
+T1189,2025-02-16,Chat,Bhopal,Wrong Item,A03,2,71.4,1,2
+T1190,2025-02-16,Call,Bhopal,Delivery Delay,A01,1,2.6,0,3
+T1191,2025-02-16,Chat,Bhopal,Wrong Item,A05,1,27.2,0,4
+T1192,2025-02-17,Chat,Jabalpur,App Issue,A08,2,33.6,0,4
+T1193,2025-02-17,Chat,Bhopal,Wrong Item,A03,5,16.6,0,4
+T1194,2025-02-18,Email,Bhopal,Delivery Delay,A07,28,5.4,0,4
+T1195,2025-02-18,Chat,Bhopal,Delivery Delay,A05,3,1.4,0,5
+T1196,2025-02-19,Chat,Indore,Delivery Delay,A04,2,2.3,0,4
+T1197,2025-02-19,Call,Jabalpur,Payment Issue,A02,2,2.6,0,5
+T1198,2025-02-19,Call,Jabalpur,Refund,A03,3,9.0,1,4
+T1199,2025-02-19,Call,Jabalpur,Refund,A08,2,10.6,1,4
+T1200,2025-02-19,Chat,Indore,Delivery Delay,A04,4,3.8,0,5
+T1201,2025-02-19,Call,Gwalior,Delivery Delay,A02,2,1.6,0,4
+T1202,2025-02-19,Call,Indore,Delivery Delay,A08,1,1.9,0,4
+T1203,2025-02-19,Chat,Bhopal,Delivery Delay,A03,1,4.3,1,4
+T1204,2025-02-19,Call,Bhopal,Delivery Delay,A02,1,1.3,0,4
+T1205,2025-02-20,Chat,Indore,Delivery Delay,A08,2,1.1,0,5
+T1206,2025-02-20,Call,Indore,App Issue,A08,2,10.5,0,4
+T1207,2025-02-20,Call,Bhopal,Refund,A01,2,10.8,0,5
+T1208,2025-02-20,Chat,Indore,Refund,A08,2,33.1,1,3
+T1209,2025-02-20,Call,Gwalior,Refund,A03,1,78.1,0,2
+T1210,2025-02-20,Call,Bhopal,Wrong Item,A08,2,16.1,0,4
+T1211,2025-02-21,Chat,Bhopal,App Issue,A01,3,4.5,0,5
+T1212,2025-02-21,Chat,Jabalpur,Delivery Delay,A08,5,4.0,0,5
+T1213,2025-02-21,Chat,Gwalior,App Issue,A03,3,8.2,0,5
+T1214,2025-02-22,Chat,Jabalpur,Payment Issue,A07,1,32.2,0,3
+T1215,2025-02-22,Email,Jabalpur,Delivery Delay,A04,42,2.0,0,4
+T1216,2025-02-22,Call,Jabalpur,Wrong Item,A01,4,6.8,1,5
+T1217,2025-02-22,Chat,Gwalior,Wrong Item,A01,1,6.5,0,5
+T1218,2025-02-23,Email,Bhopal,Wrong Item,A07,66,32.0,1,4
+T1219,2025-02-24,Email,Bhopal,Refund,A01,11,63.5,0,2
+T1220,2025-02-24,Chat,Bhopal,Refund,A08,2,11.7,1,3
+T1221,2025-02-25,Chat,Jabalpur,Delivery Delay,A01,1,6.4,0,5
+T1222,2025-02-25,Call,Gwalior,App Issue,A07,1,3.2,0,5
+T1223,2025-02-25,Email,Indore,Delivery Delay,A07,15,3.0,0,4
+T1224,2025-02-26,Chat,Bhopal,Refund,A05,2,11.5,0,4
+T1225,2025-02-26,Email,Bhopal,App Issue,A07,23,11.5,0,4
+T1226,2025-02-26,Chat,Indore,Delivery Delay,A01,4,2.8,0,5
+T1227,2025-02-26,Email,Indore,App Issue,A04,60,4.3,0,5
+T1228,2025-02-26,Email,Indore,Wrong Item,A02,43,6.9,0,5
+T1229,2025-02-27,Call,Bhopal,Delivery Delay,A04,2,5.4,0,5
+T1230,2025-02-27,Call,Gwalior,Payment Issue,A06,2,13.7,0,3
+T1231,2025-02-27,Chat,Indore,Delivery Delay,A03,1,4.6,0,4
+T1232,2025-02-27,Chat,Gwalior,Payment Issue,A02,4,6.0,0,4
+T1233,2025-02-28,Call,Bhopal,Refund,A02,1,34.0,0,3
+T1234,2025-02-28,Chat,Gwalior,Refund,A02,5,66.4,0,2
+T1235,2025-02-28,Call,Jabalpur,Delivery Delay,A01,2,4.9,0,5
+T1236,2025-03-01,Chat,Bhopal,Refund,A01,3,54.5,0,2
+T1237,2025-03-01,Chat,Indore,Wrong Item,A05,3,14.7,1,4
+T1238,2025-03-01,Chat,Indore,App Issue,A01,2,5.6,0,5
+T1239,2025-03-01,Call,Indore,Delivery Delay,A08,4,2.4,0,4
+T1240,2025-03-01,Chat,Indore,Delivery Delay,A05,3,1.0,0,5
+T1241,2025-03-01,Chat,Jabalpur,Wrong Item,A08,1,42.6,0,3
+T1242,2025-03-01,Chat,Indore,Refund,A05,4,34.1,0,4
+T1243,2025-03-02,Chat,Bhopal,Wrong Item,A04,3,1.8,0,4
+T1244,2025-03-02,Email,Jabalpur,Delivery Delay,A04,26,4.5,0,3
+T1245,2025-03-02,Chat,Bhopal,Delivery Delay,A05,5,8.4,0,5
+T1246,2025-03-02,Chat,Bhopal,App Issue,A08,3,8.9,0,5
+T1247,2025-03-02,Chat,Jabalpur,Wrong Item,A07,1,13.9,0,4
+T1248,2025-03-03,Chat,Gwalior,Wrong Item,A04,2,2.9,0,5
+T1249,2025-03-03,Call,Indore,Delivery Delay,A05,1,1.0,0,5
+T1250,2025-03-03,Chat,Bhopal,Delivery Delay,A03,3,2.7,0,5
+T1251,2025-03-03,Call,Bhopal,Refund,A01,2,15.1,0,4
+T1252,2025-03-03,Chat,Bhopal,Payment Issue,A01,6,22.6,0,4
+T1253,2025-03-04,Chat,Bhopal,Delivery Delay,A08,4,1.1,0,5
+T1254,2025-03-04,Call,Gwalior,Refund,A08,3,6.3,0,4
+T1255,2025-03-04,Email,Jabalpur,Delivery Delay,A07,14,3.4,0,5
+T1256,2025-03-04,Chat,Jabalpur,Refund,A04,4,59.2,0,3
+T1257,2025-03-05,Chat,Bhopal,Wrong Item,A06,1,11.5,1,5
+T1258,2025-03-05,Chat,Gwalior,Delivery Delay,A07,1,9.9,0,5
+T1259,2025-03-05,Chat,Indore,Delivery Delay,A01,3,2.2,0,5
+T1260,2025-03-05,Chat,Jabalpur,Payment Issue,A05,1,21.5,1,4
+T1261,2025-03-06,Chat,Gwalior,Delivery Delay,A07,1,7.0,0,4
+T1262,2025-03-06,Call,Indore,Payment Issue,A02,1,9.4,0,4
+T1263,2025-03-06,Chat,Indore,Delivery Delay,A05,4,2.1,0,5
+T1264,2025-03-06,Email,Indore,App Issue,A02,65,12.4,0,3
+T1265,2025-03-06,Email,Bhopal,Delivery Delay,A07,36,4.3,0,4
+T1266,2025-03-07,Email,Gwalior,Wrong Item,A04,45,9.2,0,4
+T1267,2025-03-07,Call,Bhopal,Refund,A08,1,55.2,0,2
+T1268,2025-03-07,Email,Indore,Wrong Item,A08,26,28.4,1,3
+T1269,2025-03-08,Chat,Gwalior,Delivery Delay,A08,3,6.6,0,5
+T1270,2025-03-08,Email,Indore,Delivery Delay,A08,52,2.1,0,4
+T1271,2025-03-08,Call,Gwalior,Delivery Delay,A04,2,0.4,0,5
+T1272,2025-03-09,Call,Indore,Payment Issue,A04,1,12.3,0,5
+T1273,2025-03-09,Chat,Gwalior,Payment Issue,A08,4,16.6,0,3
+T1274,2025-03-10,Email,Gwalior,Payment Issue,A02,7,1.2,0,5
+T1275,2025-03-10,Chat,Jabalpur,Refund,A03,3,23.2,0,3
+T1276,2025-03-10,Email,Indore,Delivery Delay,A07,33,2.1,0,4
+T1277,2025-03-10,Email,Indore,Wrong Item,A07,9,37.6,0,3
+T1278,2025-03-10,Chat,Bhopal,Wrong Item,A02,2,14.6,1,4
+T1279,2025-03-10,Call,Jabalpur,App Issue,A06,2,3.8,0,5
+T1280,2025-03-10,Call,Jabalpur,Delivery Delay,A03,1,0.5,0,5
+T1281,2025-03-11,Call,Bhopal,App Issue,A01,1,26.1,0,3
+T1282,2025-03-11,Call,Bhopal,Delivery Delay,A05,1,4.3,0,5
+T1283,2025-03-11,Call,Indore,Wrong Item,A08,1,23.2,0,3
+T1284,2025-03-11,Chat,Bhopal,Refund,A08,1,2.3,0,4
+T1285,2025-03-12,Chat,Gwalior,Delivery Delay,A08,2,2.2,0,4
+T1286,2025-03-12,Call,Bhopal,Delivery Delay,A07,3,18.1,0,4
+T1287,2025-03-12,Chat,Bhopal,Delivery Delay,A08,5,5.3,0,4
+T1288,2025-03-12,Email,Indore,Refund,A05,38,23.7,0,3
+T1289,2025-03-12,Chat,Gwalior,Delivery Delay,A08,1,5.2,0,5
+T1290,2025-03-12,Email,Indore,Delivery Delay,A06,25,0.5,0,5
+T1291,2025-03-12,Chat,Jabalpur,App Issue,A03,3,10.7,0,3
+T1292,2025-03-12,Call,Bhopal,Payment Issue,A04,1,8.0,0,4
+T1293,2025-03-12,Call,Indore,Delivery Delay,A04,2,1.9,0,5
+T1294,2025-03-12,Chat,Indore,Refund,A05,3,37.8,0,4
+T1295,2025-03-13,Call,Bhopal,Wrong Item,A01,3,2.4,0,5
+T1296,2025-03-13,Call,Indore,Wrong Item,A08,2,55.0,1,4
+T1297,2025-03-13,Call,Indore,Refund,A07,1,51.5,0,3
+T1298,2025-03-13,Chat,Indore,Wrong Item,A08,1,41.9,0,3
+T1299,2025-03-13,Call,Bhopal,Payment Issue,A03,3,17.1,0,4
+T1300,2025-03-14,Call,Jabalpur,Delivery Delay,A08,1,1.6,0,4
+T1301,2025-03-14,Chat,Bhopal,Delivery Delay,A01,2,2.1,0,5
+T1302,2025-03-14,Chat,Indore,Delivery Delay,A02,2,7.7,0,5
+T1303,2025-03-14,Call,Indore,Refund,A05,1,8.1,0,4
+T1304,2025-03-14,Email,Bhopal,Delivery Delay,A01,77,6.4,0,3
+T1305,2025-03-15,Call,Gwalior,Wrong Item,A01,1,29.7,0,3
+T1306,2025-03-15,Call,Gwalior,Payment Issue,A04,2,10.3,0,4
+T1307,2025-03-16,Chat,Gwalior,Wrong Item,A05,1,6.1,1,4
+T1308,2025-03-16,Call,Bhopal,Delivery Delay,A07,1,0.5,0,5
+T1309,2025-03-16,Chat,Indore,Delivery Delay,A05,1,2.3,0,5
+T1310,2025-03-16,Call,Jabalpur,Delivery Delay,A07,4,8.5,0,4
+T1311,2025-03-16,Call,Bhopal,Delivery Delay,A07,1,4.0,0,5
+T1312,2025-03-16,Call,Indore,Delivery Delay,A07,3,12.8,0,3
+T1313,2025-03-16,Chat,Indore,Delivery Delay,A01,3,2.1,0,4
+T1314,2025-03-17,Call,Bhopal,Delivery Delay,A05,1,2.4,0,4
+T1315,2025-03-17,Chat,Jabalpur,Delivery Delay,A02,2,3.7,0,5
+T1316,2025-03-18,Chat,Indore,Payment Issue,A04,1,34.4,0,4
+T1317,2025-03-18,Chat,Bhopal,Wrong Item,A05,1,7.6,0,4
+T1318,2025-03-18,Call,Bhopal,Refund,A06,1,25.4,0,3
+T1319,2025-03-19,Chat,Indore,Wrong Item,A03,5,2.1,0,4
+T1320,2025-03-19,Email,Gwalior,Delivery Delay,A07,22,8.6,0,5
+T1321,2025-03-19,Chat,Indore,Wrong Item,A07,1,14.9,0,4
+T1322,2025-03-19,Call,Indore,Wrong Item,A01,1,11.4,0,4
+T1323,2025-03-21,Email,Jabalpur,Wrong Item,A08,11,27.1,0,4
+T1324,2025-03-22,Chat,Gwalior,Refund,A06,2,11.3,1,4
+T1325,2025-03-22,Chat,Gwalior,Wrong Item,A01,1,37.8,0,3
+T1326,2025-03-22,Chat,Jabalpur,Delivery Delay,A08,2,3.0,0,4
+T1327,2025-03-22,Chat,Jabalpur,Delivery Delay,A08,4,3.8,0,5
+T1328,2025-03-23,Email,Gwalior,Wrong Item,A03,9,17.1,0,5
+T1329,2025-03-23,Call,Indore,Refund,A02,1,64.4,0,3
+T1330,2025-03-23,Chat,Bhopal,App Issue,A06,3,7.5,0,5
+T1331,2025-03-23,Chat,Gwalior,Refund,A03,1,43.7,0,3
+T1332,2025-03-23,Chat,Indore,Delivery Delay,A01,1,0.5,0,5
+T1333,2025-03-24,Chat,Bhopal,Wrong Item,A07,2,77.6,0,1
+T1334,2025-03-24,Call,Indore,Refund,A04,2,31.4,0,3
+T1335,2025-03-25,Call,Indore,Delivery Delay,A04,3,1.9,0,5
+T1336,2025-03-25,Chat,Indore,Payment Issue,A04,2,23.2,0,3
+T1337,2025-03-25,Call,Bhopal,Delivery Delay,A07,1,8.5,0,5
+T1338,2025-03-26,Call,Gwalior,Delivery Delay,A07,1,6.9,0,4
+T1339,2025-03-26,Chat,Bhopal,App Issue,A08,4,8.7,0,5
+T1340,2025-03-26,Chat,Jabalpur,Wrong Item,A08,2,20.9,0,4
+T1341,2025-03-26,Chat,Indore,Refund,A02,3,19.2,1,2
+T1342,2025-03-26,Chat,Bhopal,App Issue,A02,2,11.3,0,4
+T1343,2025-03-27,Chat,Gwalior,Delivery Delay,A02,9,4.4,0,4
+T1344,2025-03-27,Call,Bhopal,Payment Issue,A04,1,49.3,0,3
+T1345,2025-03-28,Chat,Indore,Delivery Delay,A05,1,5.6,0,5
+T1346,2025-03-28,Chat,Bhopal,Wrong Item,A02,5,5.9,0,5
+T1347,2025-03-28,Call,Jabalpur,Delivery Delay,A05,3,3.9,0,4
+T1348,2025-03-28,Chat,Bhopal,Delivery Delay,A05,2,7.0,0,4
+T1349,2025-03-29,Chat,Gwalior,Delivery Delay,A07,2,8.2,0,5
+T1350,2025-03-29,Call,Bhopal,App Issue,A04,1,8.3,0,4
+T1351,2025-03-29,Call,Bhopal,Refund,A06,1,44.5,1,2
+T1352,2025-03-29,Chat,Indore,App Issue,A01,1,2.0,0,5
+T1353,2025-03-29,Chat,Bhopal,Refund,A04,1,25.6,0,2
+T1354,2025-03-29,Call,Bhopal,Delivery Delay,A04,1,2.5,0,3
+T1355,2025-03-30,Chat,Bhopal,App Issue,A04,2,3.3,0,5
+T1356,2025-03-31,Call,Bhopal,Payment Issue,A02,1,13.6,0,3
+T1357,2025-03-31,Chat,Gwalior,Delivery Delay,A01,2,5.6,1,4
+T1358,2025-03-31,Chat,Bhopal,Delivery Delay,A08,2,4.2,0,5
+T1359,2025-03-31,Chat,Indore,App Issue,A03,1,22.1,0,3
+T1360,2025-03-31,Email,Gwalior,Delivery Delay,A05,50,0.7,0,4
