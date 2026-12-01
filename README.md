@@ -57,6 +57,7 @@ All queries are in [`analysis.sql`](analysis.sql).
 Delivery delays are the biggest category by volume but are closed fast and rated well. Refund tickets take 10 times longer to close and get the lowest rating. Wrong-item and refund tickets are reopened about 1 in 4 to 1 in 5 times, which means the first fix often does not solve the customer's problem.
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
 xychart-beta
     title "Avg CSAT by issue category"
     x-axis ["Delivery Delay", "App Issue", "Payment", "Wrong Item", "Refund"]
@@ -74,6 +75,7 @@ xychart-beta
 | 48+ hrs | 28 | **2.18** |
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
 xychart-beta
     title "CSAT drops as resolution time grows"
     x-axis ["0-4 hrs", "4-24 hrs", "24-48 hrs", "48+ hrs"]
